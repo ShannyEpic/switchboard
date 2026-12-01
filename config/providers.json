@@ -1,0 +1,12 @@
+{
+  "providers": [
+    {"name":"primary", "base_url":"http://mock-primary:9090/v1", "api_key_env":"PRIMARY_API_KEY", "model":"demo-model", "input_per_million":0.15, "output_per_million":0.60},
+    {"name":"fallback", "base_url":"http://mock-fallback:9090/v1", "api_key_env":"FALLBACK_API_KEY", "model":"demo-model", "input_per_million":0.15, "output_per_million":0.60}
+  ],
+  "model":"switchboard",
+  "timeout_seconds":30,
+  "attempt_timeout_seconds":10,
+  "retries":1,
+  "rate_limit_per_minute":120,
+  "cache_ttl_seconds":300
+}

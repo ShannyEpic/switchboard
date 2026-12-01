@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+*.tsbuildinfo
+coverage.out
+bin/
+benchmarks/results/*
+!benchmarks/results/.gitkeep
+.DS_Store
+
+__pycache__/
+*.pyc
